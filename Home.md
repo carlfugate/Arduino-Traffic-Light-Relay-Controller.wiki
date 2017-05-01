@@ -4,4 +4,4 @@ This project uses an Arduino and relays to control full size traffic lights.  Th
 4 Way Traffic Light
 Pedestrian Crossing Sign
 
-Carl Fugate
+--Carl Fugate
